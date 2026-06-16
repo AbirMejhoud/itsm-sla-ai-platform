@@ -1,0 +1,1 @@
+package com.example.itsm.model; public enum TicketStatus { OPEN, ASSIGNED, IN_PROGRESS, RESOLVED, CLOSED, DECLINED, FORCE_CLOSED }

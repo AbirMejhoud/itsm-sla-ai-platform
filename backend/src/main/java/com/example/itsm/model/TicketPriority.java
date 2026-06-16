@@ -1,0 +1,1 @@
+package com.example.itsm.model; public enum TicketPriority { LOW, MEDIUM, HIGH, CRITICAL }

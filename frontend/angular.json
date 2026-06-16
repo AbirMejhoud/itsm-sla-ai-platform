@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "projects": {
+    "itsm-ai-sla-frontend": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:application",
+          "options": {
+            "outputPath": "dist/itsm-ai-sla-frontend",
+            "index": "src/index.html",
+            "browser": "src/main.ts",
+            "polyfills": [
+              "zone.js"
+            ],
+            "tsConfig": "tsconfig.app.json",
+            "styles": [
+              "src/styles.css"
+            ]
+          }
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": {
+            "buildTarget": "itsm-ai-sla-frontend:build"
+          }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "05f38762-fc1e-467b-85c5-6839b2675524"
+  }
+}

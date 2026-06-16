@@ -1,0 +1,1 @@
+package com.example.itsm.dto; import jakarta.validation.constraints.*; import lombok.*; @Getter @Setter public class AssignTicketRequest { @NotBlank private String teamMemberId; }

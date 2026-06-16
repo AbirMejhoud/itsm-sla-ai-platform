@@ -1,0 +1,1 @@
+package com.example.itsm.dto; import lombok.*; @Getter @Builder public class AiMonitoringStats { private long totalTickets; private long openTickets; private long criticalTickets; private long slaBreachedTickets; private long slaRiskTickets; private String recommendation; }

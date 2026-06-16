@@ -1,0 +1,1 @@
+package com.example.itsm.dto; import com.example.itsm.model.TicketStatus; import jakarta.validation.constraints.*; import lombok.*; @Getter @Setter public class UpdateTicketStatusRequest { @NotNull private TicketStatus status; private String note; }

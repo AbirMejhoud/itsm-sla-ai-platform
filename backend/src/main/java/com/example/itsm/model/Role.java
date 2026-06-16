@@ -1,0 +1,1 @@
+package com.example.itsm.model; public enum Role { ADMIN, HELPDESK, CLIENT, TEAM_MEMBER }
